@@ -18,3 +18,11 @@ FAQ: https://bookit-crank-nation.pages.dev/faq.html
 ## Demo status
 This is a Tier 0 demo booking site. Demo bookings are saved nowhere, emailed nowhere,
 and texted nowhere. The downloadable session sheet is the only record.
+
+## Legal pages
+- Privacy: https://bookit-crank-nation.pages.dev/privacy.html
+- Terms: https://bookit-crank-nation.pages.dev/terms.html
+- Cookies: https://bookit-crank-nation.pages.dev/cookies.html
+- Accessibility: https://bookit-crank-nation.pages.dev/accessibility.html
+- Refunds and Payments: https://bookit-crank-nation.pages.dev/refunds.html
+Contact: info@radioplayinc.com · (301) 955-6914 · 4600 Powder Mill Rd, Beltsville, MD

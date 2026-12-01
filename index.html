@@ -35,6 +35,10 @@
     }
     *{box-sizing:border-box}html,body{width:100%;height:100%;overflow:hidden}body{margin:0;background:var(--paper);color:var(--ink);font-family:Manrope,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
     button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--signal);outline-offset:3px}
+    .skip-link{position:fixed;top:-100px;left:1rem;z-index:999;background:var(--ink);color:#fff;font-weight:700;padding:.75rem 1rem;border-radius:0 0 8px 8px;text-decoration:none}
+    .skip-link:focus{top:0}
+    .legal-links{font:500 11px/1.8 IBM Plex Mono,monospace;color:var(--muted);text-align:center}
+    .legal-links a{color:var(--muted)}
     .app{height:100%;height:100dvh;overflow:hidden;isolation:isolate;position:relative}
     .app:before,.app:after{content:"";position:absolute;border:1px solid var(--line);border-radius:50%;pointer-events:none;z-index:-1}
     .app:before{width:44vw;height:44vw;min-width:280px;min-height:280px;left:-22vw;bottom:-32vw}.app:after{width:24vw;height:24vw;min-width:180px;min-height:180px;right:-12vw;top:-10vw}
@@ -107,6 +111,7 @@
   </style>
 </head>
 <body>
+<a class="skip-link" href="#load-title">Skip to main content</a>
 <noscript><p>Crank Nation Studios, 4600 Powder Mill Rd, Beltsville, MD, (301) 955-6914. Book in 4 steps: pick what you need, pick hours or songs, pick a day and time, add your contact details and see the full price. Recording $60/hr with mixing and mastering included. Mixing $80/song. Mastering $50/song. Exclusive beats $200. Demo bookings are saved nowhere. See <a href="/faq.html">frequently asked questions</a>.</p></noscript>
 <main class="app" id="app">
   <nav class="chrome" aria-label="Step navigation">
@@ -123,6 +128,7 @@
       <h1 id="load-title">Your next record starts with a time slot.</h1>
       <p class="tiny">Beltsville, MD · (301) 955-6914<br>Recording · Mixing · Mastering · Exclusive beats<br>Demo site · Rates from the studio&apos;s published pricing</p>
       <button class="primary enter" id="enterBtn" type="button">Enter <span aria-hidden="true">→</span></button>
+      <p class="legal-links"><a href="/privacy.html">Privacy Policy</a> · <a href="/terms.html">Terms of Service</a> · <a href="/cookies.html">Cookie Policy</a> · <a href="/accessibility.html">Accessibility Statement</a> · <a href="/refunds.html">Refunds and Payments</a> · <a href="/faq.html">FAQ</a><br>Questions? <a href="mailto:info@radioplayinc.com">info@radioplayinc.com</a> · (301) 955-6914</p>
     </div>
   </section>
 
